@@ -1,0 +1,35 @@
+{
+  "appName": "Scriba",
+  "version": "1.0.0",
+  "stack": "python-ml-gpu",
+  "entry": "src/scriba/__main__.py",
+  "entryCommand": "bootstrap.cmd",
+  "icon": "packaging/assets/icon-source.png",
+  "accent": "#06B6D4",
+  "needsGpu": true,
+  "needsNetwork": true,
+  "publisher": "R0U5",
+  "supportUrl": "https://github.com/R0U5/Scriba",
+  "updatesUrl": "https://github.com/R0U5/Scriba/releases",
+  "signing": {
+    "enabled": false,
+    "thumbprint": "",
+    "signTool": "signtool"
+  },
+  "launcher": {
+    "target": "bootstrap.cmd",
+    "mutex": "Scriba-SingleInstance",
+    "newConsole": true,
+    "waitForExit": true,
+    "selftestArg": "--version"
+  },
+  "bootstrap": {
+    "embeddedUrl": "",
+    "embeddedSha256": ""
+  },
+  "inno": {
+    "appId": "ba8cdf1e-a21f-428c-9833-338db643a689",
+    "outputDir": "dist",
+    "installDir": "{localappdata}\\Programs\\Scriba"
+  }
+}
